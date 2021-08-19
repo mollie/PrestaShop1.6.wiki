@@ -1,0 +1,1 @@
+For further questions or concerns please raise an issue or contact us via info@mollie.com
