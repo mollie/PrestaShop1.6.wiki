@@ -12,7 +12,6 @@
 - [Configuration](Configuration)
 - [Orders](Orders)
 - [Webhooks](Webhooks)
-- [Mails](Mails)
 
 ## PAYMENT METHODS
 - [Credit Card](https://github.com/mollie/PrestaShop/wiki/Credit-Card)
