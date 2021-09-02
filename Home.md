@@ -9,7 +9,6 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Configuration](Configuration)
 - [Orders](Orders)
 - [Webhooks](Webhooks)
-- [Mails](Mails)
 
 ## PAYMENT METHODS
 - [Credit Card](https://github.com/mollie/PrestaShop/wiki/Credit-Card)
