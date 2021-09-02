@@ -1,7 +1,7 @@
 ### **Known issues**
 
   + [Order is created before successful payment](#Order-is-created-before-successful-payment)
-  + [PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”](#prestashop-16---not-able-to-send-order-confirmation-email-when-order-is-paid)
+  + [Not able to send order confirmation email when “Order is Paid”](#not-able-to-send-order-confirmation-email-when-order-is-paid)
   + [One page checkout modules not working with Apple Pay](#One-page-checkout-modules-not-working-with-Apple-Pay)
   + [Locale is invalid](#Locale-is-invalid)
   + [PrestaShop segment doesn't work](#prestashop-segment-doesnt-work)
@@ -32,7 +32,7 @@ The order creation before payment is the intended behavior. This is because:
 
 ***
 
-#### PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”
+#### Not able to send order confirmation email when “Order is Paid”
 
 This setting is available in the Mollie module for 1.7 under Advanced Settings. It is not available in 1.6 due to restrictions in 1.6. 
 
