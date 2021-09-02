@@ -11,7 +11,7 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Webhooks](Webhooks)
 
 ## PAYMENT METHODS
-- [Credit Card](https://github.com/mollie/PrestaShop/wiki/Credit-Card)
+- [Credit Card](Credit-Card)
 - [Klarna](Klarna)
 - [Apple Pay](ApplePay)
 - [Vouchers](Vouchers)
