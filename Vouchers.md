@@ -1,7 +1,7 @@
 # PrestaShop Vouchers
 ## How to enable voucher payment method within Mollie plugin
 
-PrestaShop v1.6, v1.7 +  
+PrestaShop v1.6 +  
 Mollie Plugin v4.1.0 +
 
 #### PrestaShop Catalog > Attribute + Features > Features
@@ -35,6 +35,6 @@ Mollie Plugin v4.1.0 +
 7. From Pre-defined value menu select ECO, GIFT, or MEAL
 8. Save
 
- PrestaShop 1.6 (slightly different flow from above)
+ PrestaShop 1.6 
 
 ![step6](photos/ps4.png)
