@@ -21,7 +21,7 @@ The payment method name can be edited by the merchant within the Mollie module. 
 If you are a merchant, with a webshop in only one language, then you can edit the payment method name directly in the module configuration page.
 
 
-![locale2](photos/translation4.png)
+
 
 
 
