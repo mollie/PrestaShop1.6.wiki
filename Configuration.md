@@ -34,12 +34,12 @@ Instructions:
 4. select desired language
 
 
-![locale2](photos/translation1.png)
+![locale2](photos/ps3.png)
 
 
 5. Scroll through translations, find the tab "languageservice" and expand it for "Pay Later", enter custom translation
 
 
 
-![locale2](photos/translation2.png)
-![locale2](photos/translation3.png)
+![locale2](photos/ps1.png)
+![locale2](photos/ps2.png)
