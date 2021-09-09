@@ -8,12 +8,10 @@ Mollie Plugin v4.1.0 +
 1. Confirm that Voucher is present under Features, this should have been
    installed with the Plugin update
    
-![step1](photos/step1.png)
 
-![step2](photos/step2.png)
    
 #### Mollie Module > Confirm “Vouchers” is present in list of payment methods
-![step3](photos/step3.png)
+
    
 #### Mollie Module > Vouchers
 1. Enabled - YES
@@ -24,7 +22,7 @@ Mollie Plugin v4.1.0 +
 1. Select Category - value will be applied to all products in your webshop  <br><br>
 *If you choose NONE here, you can also assign “Vouchers” value to individual products  <br><br>
 **If you choose ECO, but want a small amount of products assigned to MEAL, you can set MEAL on product level and MEAL will override the ECO setting on those select products
-![step4](photos/step4.png)
+
 
 ### Product Level Selection of Vouchers
 #### PrestaShop Catalog > Products
@@ -37,10 +35,6 @@ Mollie Plugin v4.1.0 +
 7. From Pre-defined value menu select ECO, GIFT, or MEAL
 8. Save
 
-PrestaShop 1.7
-
-![step5](photos/step5.png)
-
  PrestaShop 1.6 (slightly different flow from above)
 
-![step6](photos/step6.png)
+![step6](photos/ps4.png)
